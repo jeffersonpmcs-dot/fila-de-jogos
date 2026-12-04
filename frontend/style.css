@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #eeeeee;
+  background: #171717;
+}
+
+header {
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid #414141;
+  background: #202020;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+main {
+  display: grid;
+  align-items: start;
+  gap: 1rem;
+  width: min(calc(100% - 2rem), 64rem);
+  margin: 1.5rem auto;
+}
+
+main > section {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid #414141;
+  border-radius: 0.75rem;
+  background: #262626;
+}
+
+h2 {
+  margin: 0 0 1rem;
+}
+
+label {
+  display: block;
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #7d7d7d;
+  border-radius: 0.45rem;
+  font: inherit;
+  color: inherit;
+  background: #1b1b1b;
+}
+
+input,
+select {
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background: #353535;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+#form-jogo button {
+  margin-top: 0.75rem;
+}
+
+#form-jogo button[type="submit"] {
+  border-color: #929292;
+  color: #fff;
+  background: #4a4a4a;
+}
+
+#form-jogo button[type="submit"]:hover {
+  background: #5a5a5a;
+}
+
+:focus-visible {
+  outline: 3px solid #d6d6d6;
+  outline-offset: 3px;
+}
+
+#lista-jogos {
+  padding-left: 1.25rem;
+}
+
+#lista-jogos li {
+  padding: 0.5rem 0;
+  overflow-wrap: anywhere;
+}
+
+#lista-jogos li + li {
+  border-top: 1px solid #414141;
+}
+
+#lista-jogos button {
+  margin: 0.25rem 0 0.25rem 0.25rem;
+}
+
+@media (min-width: 48rem) {
+  main {
+    grid-template-columns: minmax(16rem, 19rem) minmax(0, 1fr);
+  }
+}

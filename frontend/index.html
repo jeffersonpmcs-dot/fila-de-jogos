@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fila de Jogos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Fila de Jogos</h1>
+    </header>
+
+    <main>
+        <section aria-labelledby="titulo-lista">
+            <h2 id="titulo-cadastro">Cadastrar jogo</h2>
+
+            <form id="form-jogo">
+                <label for="nome">Nome do jogo</label>
+                <input id="nome" name="nome" type="text" required />
+
+                <label for="plataforma">Plataforma</label>
+                <input id="plataforma" name="plataforma" type="text" required />
+
+                <label for="status">Status</label>
+                <select id="status" name="status" required>
+                    <option value="">Selecione um status</option>
+                    <option value="Quero jogar">Quero jogar</option>
+                    <option value="Jogando">Jogando</option>
+                    <option value="Concluído">Concluído</option>
+                </select>
+
+                <button type="submit">Cadastrar</button>
+                <button type="button" id="cancelar-edicao" hidden>Cancelar edição</button>
+            </form>
+
+            <p id="mensagem-formulario" role="status"></p>
+        </section>
+        <section aria-labelledby="titulo-lista">
+            <h2 id="titulo-lista">Meus jogos</h2>
+            <p id="mensagem-lista" role="status"></p>
+            <ul id="lista-jogos"></ul>
+            <p id="mensagem-exclusao" role="status"></p>
+        </section>
+        </section>
+    </main>
+</body>
+
+</html>
